@@ -1,11 +1,4 @@
-typedef enum logic[3:0]
-        {
-          IDLE  = 4'b0001,
-          START = 4'b0010,
-          DATA  = 4'b0100,
-          STOP  = 4'b1000
-        } states;
-
+`include "/home/kaansamet/RTLProjects/UART/defines/uart_defines.svh"
 //! Packages the data with start and stop bits
 //! and sends it through the tx line when enabled.
 module uart_tx (

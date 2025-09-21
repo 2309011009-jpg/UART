@@ -40,7 +40,7 @@ initial begin
   clk = 0;
   aresetn = 0;
   
-  stop_bit_width = 2'b00;
+  stop_bit_width = 2'b01;
   en = 0;
   data = 8'h00;
   tx_tick = 0;
