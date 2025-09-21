@@ -2,7 +2,6 @@
 //! Packages the data with start and stop bits
 //! and sends it through the tx line when enabled.
 module uart_tx (
-    
     input  logic      clk,
     input  logic      aresetn,
 
