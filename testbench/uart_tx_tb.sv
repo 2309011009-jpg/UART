@@ -20,7 +20,7 @@ module uart_tx_tb;
     .stop_bit_width(stop_bit_width),
     .en(en),
     .data(data),
-    .tx_tick(tx_tick),
+    .tick(tx_tick),
     .half_bit_tick(half_bit_tick),
     .baud_gen_en(baud_gen_en),
     .tx_done(tx_done),
