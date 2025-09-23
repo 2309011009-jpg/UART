@@ -32,7 +32,10 @@ module uart_tx (
     output logic      baud_gen_en,
 
     //! The baud generator counts until half when this value is set to 1.
-    output logic      half_bit_tick
+    output logic      half_bit_tick,
+    
+    output logic      idle
+
   );
 
   states state; //! The state FSM currently is in.
@@ -41,6 +44,8 @@ module uart_tx (
   logic [2:0] data_cnt; //! Counts the amount of data bits sent.
   
   logic stop_bit_flag; //! Set to 1 when the first stop bit has been sent.
+
+    assign idle = (state == IDLE);
 
   always_ff @(posedge clk or negedge aresetn) begin : Sequential_FSM_Block
     if (!aresetn) state <= IDLE;

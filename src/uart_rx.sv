@@ -1,4 +1,7 @@
 `include "/home/kaansamet/RTLProjects/UART/defines/uart_defines.svh"
+
+//! This module samples the data coming through the rx line according to
+//! the UART protocol and sends a rx_done signal.
 module uart_rx (
     input  logic      clk,
     input  logic      aresetn,
@@ -15,7 +18,9 @@ module uart_rx (
 
     //! Set for one clock cycle when data transmission is complete
     output  logic      rx_done,
-    output  logic      baud_gen_en
+    output  logic      baud_gen_en,
+
+    output logic idle
   );
 
   states state; //! The state FSM currently is in.
@@ -26,6 +31,8 @@ module uart_rx (
   logic sample; // When this is 1, rx is sampled.
   
   logic [2:0] data_cnt; //! Counts the amount of data bits received.
+
+  assign idle = (state == IDLE);
 
   assign sample = (tick_cnt == 4'b0111);
   //! Count every tick, sample at the half point of the transmitter.

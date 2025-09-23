@@ -1,3 +1,6 @@
+//! This module gives "ticks" to uart_rx and uart_tx with frequency depending
+//! on the software programmable clock_per_bit.
+
 module uart_baud_gen (
     input  logic        clk,
     input  logic        aresetn,
@@ -18,7 +21,7 @@ module uart_baud_gen (
   assign tx_tick = (tx_baud == clock_per_bit - 1) 
       || (half_bit_tick && tx_baud == clock_per_bit / 2);
       
-  assign rx_tick = (rx_baud == (clock_per_bit / 16) - 1);
+  assign rx_tick = (rx_en && rx_baud == (clock_per_bit / 16) - 1);
 
   always_ff @(posedge clk or negedge aresetn) begin : Rx_Baud_Generator
     if (!aresetn) rx_baud <= 0;
