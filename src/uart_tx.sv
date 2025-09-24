@@ -1,4 +1,4 @@
-`include "/home/kaansamet/RTLProjects/UART/defines/uart_defines.svh"
+`include "/home/kaansamet/RTLProjects/UART/defines/uart_states.svh"
 //! Packages the data with start and stop bits
 //! and sends it through the tx line when enabled.
 module uart_tx (
@@ -45,7 +45,7 @@ module uart_tx (
   
   logic stop_bit_flag; //! Set to 1 when the first stop bit has been sent.
 
-    assign idle = (state == IDLE);
+  assign idle = (state != DATA);
 
   always_ff @(posedge clk or negedge aresetn) begin : Sequential_FSM_Block
     if (!aresetn) state <= IDLE;

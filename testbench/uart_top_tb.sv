@@ -1,4 +1,4 @@
-
+`include "/home/kaansamet/RTLProjects/UART/defines/uart_addresses.svh"
 module uart_top_tb;
 
   //Ports
@@ -63,26 +63,24 @@ task automatic axi_write (
     input  [31:0] data
 );
 begin
-    // Address channel
+    // drive address and data together
     S_AXI_AWADDR  <= addr;
-    S_AXI_AWPROT  <= 3'b000; // default
+    S_AXI_AWPROT  <= 3'b000;
     S_AXI_AWVALID <= 1;
-    @(posedge S_AXI_ACLK);
-    while (!S_AXI_AWREADY) @(posedge S_AXI_ACLK);
+
+    S_AXI_WDATA   <= data;
+    S_AXI_WSTRB   <= 4'hF;
+    S_AXI_WVALID  <= 1;
+
+    // wait for both to complete
+    do @(posedge S_AXI_ACLK); while (!S_AXI_AWREADY || !S_AXI_WREADY);
+
     S_AXI_AWVALID <= 0;
+    S_AXI_WVALID  <= 0;
 
-    // Data channel
-    S_AXI_WDATA  <= data;
-    S_AXI_WSTRB  <= 4'hF;  // enable all bytes
-    S_AXI_WVALID <= 1;
-    @(posedge S_AXI_ACLK);
-    while (!S_AXI_WREADY) @(posedge S_AXI_ACLK);
-    S_AXI_WVALID <= 0;
-
-    // Response channel
+    // response
     S_AXI_BREADY <= 1;
-    @(posedge S_AXI_ACLK);
-    while (!S_AXI_BVALID) @(posedge S_AXI_ACLK);
+    do @(posedge S_AXI_ACLK); while (!S_AXI_BVALID);
     S_AXI_BREADY <= 0;
 end
 endtask
@@ -124,11 +122,17 @@ initial begin
   
   #100;
 
-  axi_write(5'h00, 32'hDEADBEEF);
+  axi_write(`UART_CPB_ADDR, 32'd16);
+  axi_write(`UART_STP_ADDR, 32'b01);
+  axi_write(`UART_TDR_ADDR, 32'h5A);
+  axi_write(`UART_CFG_ADDR, 32'b001);
+  repeat ((11 * 16) - 3) @(posedge S_AXI_ACLK);
+  axi_write(`UART_CFG_ADDR, 32'b000);
   
-  #100;
-  
-  axi_read(5'h00);
+
+
+
+
 end
 
 endmodule

@@ -1,5 +1,5 @@
-`ifndef UART_DEFINES_VH
-`define UART_DEFINES_VH
+`ifndef UART_STATES_VH
+`define UART_STATES_VH
 
 typedef enum logic[3:0]
         {
@@ -10,3 +10,4 @@ typedef enum logic[3:0]
         } states;
 
 `endif
+  

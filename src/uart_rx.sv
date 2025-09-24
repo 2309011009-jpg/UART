@@ -1,4 +1,4 @@
-`include "/home/kaansamet/RTLProjects/UART/defines/uart_defines.svh"
+`include "/home/kaansamet/RTLProjects/UART/defines/uart_states.svh"
 
 //! This module samples the data coming through the rx line according to
 //! the UART protocol and sends a rx_done signal.
@@ -32,7 +32,7 @@ module uart_rx (
   
   logic [2:0] data_cnt; //! Counts the amount of data bits received.
 
-  assign idle = (state == IDLE);
+  assign idle = 1;
 
   assign sample = (tick_cnt == 4'b0111);
   //! Count every tick, sample at the half point of the transmitter.
