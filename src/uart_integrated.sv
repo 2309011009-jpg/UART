@@ -188,7 +188,7 @@ uart_top  uart_top_inst (
     .aw_burst_o(),
     .aw_lock_o(),
     .aw_cache_o(),
-    .aw_prot_o(),
+    .aw_prot_o(S_AXI_AWPROT_instr),
     .aw_region_o(),
     .aw_user_o(),
     .aw_qos_o(),
@@ -212,7 +212,7 @@ uart_top  uart_top_inst (
     .ar_burst_o(),
     .ar_lock_o(),
     .ar_cache_o(),
-    .ar_prot_o(),
+    .ar_prot_o(S_AXI_ARPROT_instr),
     .ar_region_o(),
     .ar_user_o(),
     .ar_qos_o(),
@@ -226,6 +226,37 @@ uart_top  uart_top_inst (
     .r_valid_i(S_AXI_RVALID_instr),
     .r_ready_o(S_AXI_RREADY_instr)
   );
+
+axi_bram_ctrl_0 rom(
+
+    .s_axi_aclk       (clk),
+    .s_axi_aresetn    (aresetn),
+    .s_axi_awvalid    (S_AXI_AWVALID_instr),
+    .s_axi_awready    (S_AXI_AWREADY_instr),
+    .s_axi_awaddr     (S_AXI_AWADDR_instr[11:0]),
+    .s_axi_awprot     (S_AXI_AWPROT_instr),
+    .s_axi_wvalid     (S_AXI_WVALID_instr),
+    .s_axi_wready     (S_AXI_WREADY_instr),
+    .s_axi_wdata      (S_AXI_WDATA_instr),
+    .s_axi_wstrb      (S_AXI_WSTRB_instr),
+    .s_axi_bvalid     (S_AXI_BVALID_instr),
+    .s_axi_bready     (S_AXI_BREADY_instr),
+    .s_axi_bresp      (S_AXI_BRESP_instr),
+    .s_axi_arvalid    (S_AXI_ARVALID_instr),
+    .s_axi_arready    (S_AXI_ARREADY_instr),
+    .s_axi_araddr     (S_AXI_ARADDR_instr[11:0]),
+    .s_axi_arprot     (S_AXI_ARPROT_instr),
+    .s_axi_rvalid     (S_AXI_RVALID_instr),
+    .s_axi_rready     (S_AXI_RREADY_instr),
+    .s_axi_rdata      (S_AXI_RDATA_instr),
+    .s_axi_rresp      (S_AXI_RRESP_instr)
+
+
+
+
+
+
+);
 
 
 cv32e40p_top # (
