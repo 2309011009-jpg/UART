@@ -64,7 +64,10 @@ module uart_integrated (
   logic [31:0] data_rdata_i;
 
 
-
+  logic [11:0] rom_addr;
+  logic        rom_en;
+  logic        rom_clk;
+  logic [31:0] rom_dout;
 
 
 
@@ -227,13 +230,13 @@ uart_top  uart_top_inst (
     .r_ready_o(S_AXI_RREADY_instr)
   );
 
-axi_bram_ctrl_0 rom(
+axi_bram_ctrl_0 rom_controller(
 
     .s_axi_aclk       (clk),
     .s_axi_aresetn    (aresetn),
     .s_axi_awvalid    (S_AXI_AWVALID_instr),
     .s_axi_awready    (S_AXI_AWREADY_instr),
-    .s_axi_awaddr     (S_AXI_AWADDR_instr[11:0]),
+    .s_axi_awaddr     (S_AXI_AWADDR_instr[12:0]),
     .s_axi_awprot     (S_AXI_AWPROT_instr),
     .s_axi_wvalid     (S_AXI_WVALID_instr),
     .s_axi_wready     (S_AXI_WREADY_instr),
@@ -249,14 +252,23 @@ axi_bram_ctrl_0 rom(
     .s_axi_rvalid     (S_AXI_RVALID_instr),
     .s_axi_rready     (S_AXI_RREADY_instr),
     .s_axi_rdata      (S_AXI_RDATA_instr),
-    .s_axi_rresp      (S_AXI_RRESP_instr)
+    .s_axi_rresp      (S_AXI_RRESP_instr),
+    
+    .bram_addr_a(rom_addr),
+    .bram_clk_a(rom_clk),
+    .bram_rddata_a(rom_dout),
+    .bram_en_a(rom_en)
+);
 
-
-
-
-
+blk_mem_gen_0 rom(
+.addra(rom_addr),
+.clka(rom_clk),
+.douta(rom_dout),
+.ena(rom_en)
 
 );
+
+
 
 
 cv32e40p_top # (
@@ -273,9 +285,9 @@ cv32e40p_top # (
     .rst_ni                 (aresetn),
     .pulp_clock_en_i        (0),
     .scan_cg_en_i           (0),
-    .boot_addr_i            (1000_0000),
-    .mtvec_addr_i           (0000_0000),
-    .dm_halt_addr_i         (0000_0000),
+    .boot_addr_i            (32'h1000_0000),
+    .mtvec_addr_i           (32'h0000_0000),
+    .dm_halt_addr_i         (32'h0000_0000),
     .hart_id_i              (),
     .dm_exception_addr_i    (0000_0000),
     .instr_req_o            (instr_req_o),
