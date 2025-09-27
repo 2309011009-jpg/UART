@@ -247,7 +247,7 @@ axi_bram_ctrl_0 rom_controller(
     .s_axi_bresp      (S_AXI_BRESP_instr),
     .s_axi_arvalid    (S_AXI_ARVALID_instr),
     .s_axi_arready    (S_AXI_ARREADY_instr),
-    .s_axi_araddr     (S_AXI_ARADDR_instr[11:0]),
+    .s_axi_araddr     (S_AXI_ARADDR_instr[12:0]),
     .s_axi_arprot     (S_AXI_ARPROT_instr),
     .s_axi_rvalid     (S_AXI_RVALID_instr),
     .s_axi_rready     (S_AXI_RREADY_instr),
@@ -260,16 +260,13 @@ axi_bram_ctrl_0 rom_controller(
     .bram_en_a(rom_en)
 );
 
-blk_mem_gen_0 rom(
-.addra(rom_addr),
+blk_mem_gen_0 bootrom(
+.addra(rom_addr >> 2),
 .clka(rom_clk),
 .douta(rom_dout),
 .ena(rom_en)
 
 );
-
-
-
 
 cv32e40p_top # (
     .COREV_PULP(0),
