@@ -35,17 +35,17 @@ module uart_top(
     output  wire tx
 );
 
-logic [7:0] captured_data;
-logic       data_received;
-logic       transmit_complete;
+wire [7:0] captured_data;
+wire       data_received;
+wire       transmit_complete;
 
-logic tx_tick, rx_tick;
-logic tx_en, rx_en;
-logic half_bit_tick;
+wire tx_tick, rx_tick;
+wire tx_en, rx_en;
+wire half_bit_tick;
 
-logic tx_idle, rx_idle;
+wire tx_idle, rx_idle;
 
-logic [31:0] UART_CPB, UART_STP, UART_RDR, UART_TDR, UART_CFG;
+wire [31:0] UART_CPB, UART_STP, UART_RDR, UART_TDR, UART_CFG;
 
 
 uart_axi uart_axi_inst (

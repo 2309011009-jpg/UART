@@ -1,48 +1,90 @@
-.data
-uart_addr: .word 0x10000000
-baud:      .word 5208, 2604, 27 #Respectively; 9600, 19200 and 1843200
+.data 0x10010000
+baud:      .word 5208, 2604, 32 #Respectively; 9600, 19200 and 1250000
 name:	   .string "KAANSAMETCEKMEZ"
 
 .text
 
-main:
+# NOTES TO SELF
+# 1-) YOU NEED A DUMMY WRITE OR ELSE THE DATA MEMORY DOES NOT WORK FOR REASONS UNKNOWN
+# 2-) ADD A NOP BEFORE JUMP OR BRANCH
+# 3-) USE ONLY REGISTERS X5-X7, X28-X31 when possible
+# 4-) 3 NOPS at the beginning just in case	
 
-	lw x1, uart_addr
-	la x2, baud
-	la x7, name
-	li x6, 0x001 	 # CFG
-	 
-set_configs:
-		  	 
-	lw x3, 0(x2)   # BAUD
-	sw x3, 0x00(x1)
-	li x4, 0x00    # STP
-	sw x4, 0x04(x1)
+main:
+	nop
+	nop
+	nop
 	
-	sw x5, 0x0C(x1)
+	# MEMORY ADDRESS 
+	lui x5, 0x10010
 	
-	li x10,  15 # Amount Of Letters in name
-	tdr_loop:
-		beqz x10, end
-		addi x10,x10, -1
-		lb x5, 0(x7)   # TDR
-		addi x7,x7, 1 # Increment address
-		sw x5, 0x0C(x1)
+	# UART ADDRESS
+	lui x6, 0x10000
+	
+	# BAUD ADDRESS
+	addi x18, x5, 0x00
+	
+	# DATA ADDRESS
+	addi x19, x5, 0x0C
+	
+	# LOOP NUMBER
+	lui x20, 0x00
+	
+	li x21, 3
+	li x22, 15
+	config:
+		nop
+		nop
+		nop
+		
+				
+		# CAPTURE BAUD
+		lw x0, 0x00(x18)
+		lw x28, 0x00(x18)
+		
+		# CAPTURE DATA
+		lb x0, 0x00(x19)
+		lb x29, 0x00(x19)
+		
+		# CAPTURE STP
+		lui x30, 0x00
+		addi x30, x20, 0
+		
+		# CAPTURE CFG
+		li x31, 0x001 
+		
+		# SET WAIT AMOUNT
+		li x7, 5208
 		
 		
-		li x9, 3 # (Bit Amount - 1) / instruction amount: 10-1/3
-		mul x8, x9,x3 # Wait for (Bit Amount * Baud Rate) Clock cycles
+		# CONFIGURE & SEND
+		sw x28, 0x00(x6)
+		sw x29, 0x0C(x6)
+		sw x30, 0x04(x6)
+		sw x31, 0x10(x6)
 		
+		# STOP IT FROM TRANSMITTING FURTHER
+		lui x31, 0x000
+		sw x31, 0x10(x6)
 		
-		
-		
-		sw x6, 0x10(x1)
+		addi x19, x19, 0x01
+		addi x20, x20, 0x01
+		# STOP AFTER TRANSMITTING 4 TIMES
+		nop
+		bge  x20, x22  inf_loop
+		nop
+		bge  x20, x21, wait_uart_loop
+		addi x18, x18, 0x04
 		wait_uart_loop:
-			beq x8, x0, tdr_loop # Get Out of the loop if x8 == 0
-			addi x8,x8, -1
-			j wait_uart_loop
+				nop
+				nop
+				nop
+				beq x7, x0, config # Get Out of the loop if x8 == 0
+				addi x7,x7, -1
+				nop
+				j wait_uart_loop
 		
-	
-end:
-	j end
+	inf_loop:
+		nop
+		j inf_loop
 	
