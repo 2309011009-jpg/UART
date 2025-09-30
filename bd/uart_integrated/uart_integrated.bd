@@ -75,7 +75,7 @@
     "components": {
       "uart_top_0": {
         "vlnv": "localdomain:user:uart_top:1.0",
-        "ip_revision": "2",
+        "ip_revision": "3",
         "xci_name": "uart_integrated_uart_top_0_0",
         "xci_path": "ip/uart_integrated_uart_top_0_0/uart_integrated_uart_top_0_0.xci",
         "inst_hier_path": "uart_top_0",
@@ -152,7 +152,7 @@
             "value": "AXI4LITE"
           },
           "READ_LATENCY": {
-            "value": "3"
+            "value": "1"
           },
           "SINGLE_PORT_BRAM": {
             "value": "1"
@@ -388,21 +388,21 @@
       "S_AXI_ACLK_0_1": {
         "ports": [
           "S_AXI_ACLK_0",
-          "uart_top_0/S_AXI_ACLK",
           "data_ctrl/s_axi_aclk",
           "axi_crossbar_0/aclk",
           "instr_ctrl/s_axi_aclk",
-          "CPU_AXI_0/S_AXI_ACLK"
+          "CPU_AXI_0/S_AXI_ACLK",
+          "uart_top_0/S_AXI_ACLK"
         ]
       },
       "S_AXI_ARESETN_0_1": {
         "ports": [
           "S_AXI_ARESETN_0",
-          "uart_top_0/S_AXI_ARESETN",
           "data_ctrl/s_axi_aresetn",
           "axi_crossbar_0/aresetn",
           "instr_ctrl/s_axi_aresetn",
-          "CPU_AXI_0/S_AXI_ARESETN"
+          "CPU_AXI_0/S_AXI_ARESETN",
+          "uart_top_0/S_AXI_ARESETN"
         ]
       },
       "data_ctrl_bram_addr_a": {

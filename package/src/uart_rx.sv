@@ -39,7 +39,7 @@ module uart_rx (
   //! Reset when rx_done.
   always_ff @(posedge clk or negedge aresetn) begin : Tick_Counter
     if(!aresetn)      tick_cnt <= 0;
-    else if(rx_done)  tick_cnt <= 0;
+    else if(state == IDLE)  tick_cnt <= 0;
     else if(tick)     tick_cnt <= tick_cnt + 1;
   end
 

@@ -68,7 +68,7 @@ uart_integrated_axi_bram_ctrl_0_0_sc::uart_integrated_axi_bram_ctrl_0_0_sc(const
     model_param_props.addLong("C_S_AXI_ID_WIDTH", "1");
     model_param_props.addLong("C_S_AXI_SUPPORTS_NARROW_BURST", "0");
     model_param_props.addLong("C_SINGLE_PORT_BRAM", "1");
-    model_param_props.addLong("C_READ_LATENCY", "3");
+    model_param_props.addLong("C_READ_LATENCY", "1");
     model_param_props.addLong("C_RD_CMD_OPTIMIZATION", "0");
     model_param_props.addLong("C_S_AXI_CTRL_ADDR_WIDTH", "32");
     model_param_props.addLong("C_S_AXI_CTRL_DATA_WIDTH", "32");

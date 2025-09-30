@@ -122,7 +122,7 @@ initial begin
   
   #100;
 
-  axi_write(`UART_CPB_ADDR, 32'd16);
+  axi_write(`UART_CPB_ADDR, 32'd48);
   axi_write(`UART_STP_ADDR, 32'b01);
   axi_write(`UART_TDR_ADDR, 32'h5A);
   axi_write(`UART_CFG_ADDR, 32'b001);

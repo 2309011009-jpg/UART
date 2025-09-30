@@ -5,7 +5,7 @@
 
 ## Clock signal
 set_property -dict { PACKAGE_PIN W5   IOSTANDARD LVCMOS33 } [get_ports S_AXI_ACLK_0]
-create_clock -add -name sys_clk_pin -period 20.00 -waveform {0 10} [get_ports S_AXI_ACLK_0]
+create_clock -add -name sys_clk_pin -period 18.08400 -waveform {0 9.042} [get_ports S_AXI_ACLK_0]
 
 
 ## Switches

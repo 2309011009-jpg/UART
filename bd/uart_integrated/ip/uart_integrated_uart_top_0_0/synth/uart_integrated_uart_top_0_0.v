@@ -48,7 +48,7 @@
 
 
 // IP VLNV: localdomain:user:uart_top:1.0
-// IP Revision: 2
+// IP Revision: 3
 
 (* X_CORE_INFO = "uart_top,Vivado 2025.1" *)
 (* CHECK_LICENSE_TYPE = "uart_integrated_uart_top_0_0,uart_top,{}" *)
