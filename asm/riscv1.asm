@@ -1,5 +1,5 @@
 .data 0x10010000
-baud:      .word 5208, 2604, 32 #Respectively; 9600, 19200 and 1250000
+baud:      .word 5760, 2880, 480, !!60, !!55, 48, !!24, 16 #Respectively; 9600, 19200, 115200, !!921600, !!1000000, 1152000, !!2304000, 3456000 with 55.296 MHz
 name:	   .string "KAANSAMETCEKMEZ"
 
 .text
@@ -25,12 +25,12 @@ main:
 	addi x18, x5, 0x00
 	
 	# DATA ADDRESS
-	addi x19, x5, 0x0C
+	addi x19, x5, 0x20
 	
 	# LOOP NUMBER
 	lui x20, 0x00
 	
-	li x21, 3
+	li x21, 8
 	li x22, 15
 	config:
 		nop
