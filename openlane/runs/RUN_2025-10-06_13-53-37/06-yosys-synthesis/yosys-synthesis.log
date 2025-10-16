@@ -1,0 +1,1676 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2024  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)
+Loaded SDC plugin
+
+1. Executing Liberty frontend: /home/kaansamet/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing Verilog-2005 frontend: /home/kaansamet/RTLProjects/UART/src/uart_axi.sv
+Parsing SystemVerilog input from `/home/kaansamet/RTLProjects/UART/src/uart_axi.sv' to AST representation.
+Storing AST representation for module `$abstract\uart_axi'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv
+Parsing SystemVerilog input from `/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv' to AST representation.
+Storing AST representation for module `$abstract\uart_baud_gen'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/kaansamet/RTLProjects/UART/src/uart_rx.sv
+Parsing SystemVerilog input from `/home/kaansamet/RTLProjects/UART/src/uart_rx.sv' to AST representation.
+Storing AST representation for module `$abstract\uart_rx'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/kaansamet/RTLProjects/UART/src/uart_tx.sv
+Parsing SystemVerilog input from `/home/kaansamet/RTLProjects/UART/src/uart_tx.sv' to AST representation.
+Storing AST representation for module `$abstract\uart_tx'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/kaansamet/RTLProjects/UART/src/uart_top.v
+Parsing SystemVerilog input from `/home/kaansamet/RTLProjects/UART/src/uart_top.v' to AST representation.
+Storing AST representation for module `$abstract\uart_top'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/kaansamet/RTLProjects/UART/defines/uart_states.svh
+Parsing SystemVerilog input from `/home/kaansamet/RTLProjects/UART/defines/uart_states.svh' to AST representation.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/kaansamet/RTLProjects/UART/defines/uart_addresses.svh
+Parsing SystemVerilog input from `/home/kaansamet/RTLProjects/UART/defines/uart_addresses.svh' to AST representation.
+Successfully finished Verilog frontend.
+
+9. Executing HIERARCHY pass (managing design hierarchy).
+
+10. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_top'.
+Generating RTLIL representation for module `\uart_top'.
+
+10.1. Analyzing design hierarchy..
+Top module:  \uart_top
+
+10.2. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+Generating RTLIL representation for module `\uart_rx'.
+
+10.3. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+Generating RTLIL representation for module `\uart_tx'.
+
+10.4. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_baud_gen'.
+Generating RTLIL representation for module `\uart_baud_gen'.
+
+10.5. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_axi'.
+Generating RTLIL representation for module `\uart_axi'.
+
+10.6. Analyzing design hierarchy..
+Top module:  \uart_top
+Used module:     \uart_rx
+Used module:     \uart_tx
+Used module:     \uart_baud_gen
+Used module:     \uart_axi
+
+10.7. Analyzing design hierarchy..
+Top module:  \uart_top
+Used module:     \uart_rx
+Used module:     \uart_tx
+Used module:     \uart_baud_gen
+Used module:     \uart_axi
+Removing unused module `$abstract\uart_top'.
+Removing unused module `$abstract\uart_tx'.
+Removing unused module `$abstract\uart_rx'.
+Removing unused module `$abstract\uart_baud_gen'.
+Removing unused module `$abstract\uart_axi'.
+Removed 5 unused modules.
+Renaming module uart_top to uart_top.
+
+11. Generating Graphviz representation of design.
+Writing dot description to `/home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/06-yosys-synthesis/hierarchy.dot'.
+Dumping module uart_top to page 1.
+
+12. Executing TRIBUF pass.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1. Analyzing design hierarchy..
+Top module:  \uart_top
+Used module:     \uart_rx
+Used module:     \uart_tx
+Used module:     \uart_baud_gen
+Used module:     \uart_axi
+
+13.2. Analyzing design hierarchy..
+Top module:  \uart_top
+Used module:     \uart_rx
+Used module:     \uart_tx
+Used module:     \uart_baud_gen
+Used module:     \uart_axi
+Removed 0 unused modules.
+
+14. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+15. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:35$57 in module uart_baud_gen.
+Marked 2 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:26$54 in module uart_baud_gen.
+Marked 2 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:118$40 in module uart_tx.
+Marked 9 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35 in module uart_tx.
+Marked 1 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:56$30 in module uart_tx.
+Marked 1 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:50$28 in module uart_tx.
+Marked 7 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18 in module uart_rx.
+Marked 1 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:60$16 in module uart_rx.
+Marked 1 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:55$10 in module uart_rx.
+Marked 1 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:46$6 in module uart_rx.
+Marked 2 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:40$2 in module uart_rx.
+Marked 2 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64 in module uart_axi.
+Marked 1 switch rules as full_case in process $proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60 in module uart_axi.
+Removed a total of 0 dead cases.
+
+16. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 7 assignments to connections.
+
+17. Executing PROC_INIT pass (extract init attributes).
+
+18. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \aresetn in `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:35$57'.
+Found async reset \aresetn in `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:26$54'.
+Found async reset \aresetn in `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:118$40'.
+Found async reset \aresetn in `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:56$30'.
+Found async reset \aresetn in `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:50$28'.
+Found async reset \aresetn in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:60$16'.
+Found async reset \aresetn in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:55$10'.
+Found async reset \aresetn in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:46$6'.
+Found async reset \aresetn in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:40$2'.
+Found async reset \S_AXI_ARESETN in `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+Found async reset \S_AXI_ARESETN in `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60'.
+
+19. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~39 debug messages>
+
+20. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:35$57'.
+     1/1: $0\tx_baud[31:0]
+Creating decoders for process `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:26$54'.
+     1/1: $0\rx_baud[31:0]
+Creating decoders for process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:118$40'.
+     1/2: $0\stop_bit_flag[0:0]
+     2/2: $0\half_bit_tick[0:0]
+Creating decoders for process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+     1/15: $9\next[3:0]
+     2/15: $8\next[3:0]
+     3/15: $4\tx_done[0:0]
+     4/15: $7\next[3:0]
+     5/15: $6\next[3:0]
+     6/15: $3\tx_done[0:0]
+     7/15: $5\next[3:0]
+     8/15: $2\tx_done[0:0]
+     9/15: $4\next[3:0]
+    10/15: $3\next[3:0]
+    11/15: $2\next[3:0]
+    12/15: $1\next[3:0]
+    13/15: $1\baud_gen_en[0:0]
+    14/15: $1\tx[0:0]
+    15/15: $1\tx_done[0:0]
+Creating decoders for process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:56$30'.
+     1/1: $0\data_cnt[2:0]
+Creating decoders for process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:50$28'.
+     1/1: $0\state[3:0]
+Creating decoders for process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+     1/11: $3\rx_done[0:0]
+     2/11: $7\next[3:0]
+     3/11: $6\next[3:0]
+     4/11: $2\rx_done[0:0]
+     5/11: $5\next[3:0]
+     6/11: $4\next[3:0]
+     7/11: $3\next[3:0]
+     8/11: $2\next[3:0]
+     9/11: $1\next[3:0]
+    10/11: $1\baud_gen_en[0:0]
+    11/11: $1\rx_done[0:0]
+Creating decoders for process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:60$16'.
+     1/1: $0\state[3:0]
+Creating decoders for process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:55$10'.
+     1/1: $0\data_cnt[2:0]
+Creating decoders for process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:46$6'.
+     1/2: $0\data[7:0] [7]
+     2/2: $0\data[7:0] [6:0]
+Creating decoders for process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:40$2'.
+     1/1: $0\tick_cnt[3:0]
+Creating decoders for process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+     1/16: $0\UART_CFG[31:0] [31:3]
+     2/16: $0\UART_CFG[31:0] [2]
+     3/16: $0\UART_RDR[31:0] [7:0]
+     4/16: $0\UART_CFG[31:0] [1]
+     5/16: $0\UART_CFG[31:0] [0]
+     6/16: $0\write_received[0:0]
+     7/16: $0\address_received[0:0]
+     8/16: $0\wdata[31:0]
+     9/16: $0\awaddr[4:0]
+    10/16: $0\S_AXI_WREADY[0:0]
+    11/16: $0\UART_TDR[31:0]
+    12/16: $0\UART_RDR[31:0] [31:8]
+    13/16: $0\UART_STP[31:0]
+    14/16: $0\UART_CPB[31:0]
+    15/16: $0\S_AXI_BVALID[0:0]
+    16/16: $0\S_AXI_AWREADY[0:0]
+Creating decoders for process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60'.
+     1/3: $0\S_AXI_RDATA[31:0]
+     2/3: $0\S_AXI_RVALID[0:0]
+     3/3: $0\S_AXI_ARREADY[0:0]
+
+21. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\uart_tx.\tx' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_tx.\tx_done' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_tx.\baud_gen_en' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_tx.\next' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_rx.\baud_gen_en' from process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+No latch inferred for signal `\uart_rx.\rx_done' from process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+No latch inferred for signal `\uart_rx.\next' from process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+
+22. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\uart_baud_gen.\tx_baud' using process `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:35$57'.
+  created $adff cell `$procdff$395' with positive edge clock and positive level reset.
+Creating register for signal `\uart_baud_gen.\rx_baud' using process `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:26$54'.
+  created $adff cell `$procdff$400' with positive edge clock and positive level reset.
+Creating register for signal `\uart_tx.\half_bit_tick' using process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:118$40'.
+  created $adff cell `$procdff$405' with positive edge clock and positive level reset.
+Creating register for signal `\uart_tx.\stop_bit_flag' using process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:118$40'.
+  created $adff cell `$procdff$410' with positive edge clock and positive level reset.
+Creating register for signal `\uart_tx.\data_cnt' using process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:56$30'.
+  created $adff cell `$procdff$415' with positive edge clock and positive level reset.
+Creating register for signal `\uart_tx.\state' using process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:50$28'.
+  created $adff cell `$procdff$420' with positive edge clock and positive level reset.
+Creating register for signal `\uart_rx.\state' using process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:60$16'.
+  created $adff cell `$procdff$425' with positive edge clock and positive level reset.
+Creating register for signal `\uart_rx.\data_cnt' using process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:55$10'.
+  created $adff cell `$procdff$430' with positive edge clock and positive level reset.
+Creating register for signal `\uart_rx.\data' using process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:46$6'.
+  created $adff cell `$procdff$435' with positive edge clock and positive level reset.
+Creating register for signal `\uart_rx.\tick_cnt' using process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:40$2'.
+  created $adff cell `$procdff$440' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\S_AXI_AWREADY' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$445' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\S_AXI_WREADY' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$450' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\S_AXI_BVALID' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$455' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\UART_CPB' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$460' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\UART_STP' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$465' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\UART_RDR' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$470' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\UART_TDR' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$475' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\UART_CFG' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$480' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\awaddr' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$485' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\wdata' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$490' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\address_received' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$495' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\write_received' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+  created $adff cell `$procdff$500' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\S_AXI_ARREADY' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60'.
+  created $adff cell `$procdff$505' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\S_AXI_RVALID' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60'.
+  created $adff cell `$procdff$510' with positive edge clock and positive level reset.
+Creating register for signal `\uart_axi.\S_AXI_RDATA' using process `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60'.
+  created $adff cell `$procdff$515' with positive edge clock and positive level reset.
+
+23. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+24. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:35$57'.
+Removing empty process `uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:35$57'.
+Found and cleaned up 2 empty switches in `\uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:26$54'.
+Removing empty process `uart_baud_gen.$proc$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:26$54'.
+Found and cleaned up 3 empty switches in `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:118$40'.
+Removing empty process `uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:118$40'.
+Found and cleaned up 9 empty switches in `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+Removing empty process `uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+Found and cleaned up 1 empty switch in `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:56$30'.
+Removing empty process `uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:56$30'.
+Removing empty process `uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:50$28'.
+Found and cleaned up 7 empty switches in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+Removing empty process `uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+Removing empty process `uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:60$16'.
+Found and cleaned up 1 empty switch in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:55$10'.
+Removing empty process `uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:55$10'.
+Found and cleaned up 1 empty switch in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:46$6'.
+Removing empty process `uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:46$6'.
+Found and cleaned up 2 empty switches in `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:40$2'.
+Removing empty process `uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:40$2'.
+Found and cleaned up 8 empty switches in `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+Removing empty process `uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:84$64'.
+Found and cleaned up 3 empty switches in `\uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60'.
+Removing empty process `uart_axi.$proc$/home/kaansamet/RTLProjects/UART/src/uart_axi.sv:52$60'.
+Cleaned up 39 empty switches.
+
+25. Executing CHECK pass (checking for obvious problems).
+Checking module uart_top...
+Checking module uart_baud_gen...
+Checking module uart_tx...
+Checking module uart_rx...
+Checking module uart_axi...
+Found and reported 0 problems.
+
+26. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+Optimizing module uart_baud_gen.
+<suppressed ~8 debug messages>
+Optimizing module uart_tx.
+<suppressed ~9 debug messages>
+Optimizing module uart_rx.
+<suppressed ~14 debug messages>
+Optimizing module uart_axi.
+<suppressed ~32 debug messages>
+
+27. Executing FLATTEN pass (flatten design).
+Deleting now unused module uart_baud_gen.
+Deleting now unused module uart_tx.
+Deleting now unused module uart_rx.
+Deleting now unused module uart_axi.
+<suppressed ~4 debug messages>
+
+28. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+<suppressed ~1 debug messages>
+
+29. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 38 unused cells and 215 unused wires.
+<suppressed ~39 debug messages>
+
+30. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+31. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+<suppressed ~117 debug messages>
+Removed a total of 39 cells.
+
+32. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$226.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$228.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$234.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$236.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$242.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$248.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$255.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$264.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$266.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$274.
+    dead port 2/2 on $mux $flatten\uart_rx_inst.$procmux$283.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$101.
+    dead port 1/2 on $mux $flatten\uart_tx_inst.$procmux$104.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$106.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$108.
+    dead port 1/2 on $mux $flatten\uart_tx_inst.$procmux$116.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$118.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$120.
+    dead port 1/2 on $mux $flatten\uart_tx_inst.$procmux$128.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$130.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$132.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$140.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$142.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$144.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$151.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$153.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$160.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$162.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$168.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$174.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$181.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$189.
+    dead port 2/2 on $mux $flatten\uart_tx_inst.$procmux$198.
+Removed 33 multiplexer ports.
+<suppressed ~34 debug messages>
+
+33. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+    New ctrl vector for $pmux cell $flatten\uart_rx_inst.$procmux$292: $auto$opt_reduce.cc:134:opt_pmux$521
+    New ctrl vector for $pmux cell $flatten\uart_tx_inst.$procmux$207: $auto$opt_reduce.cc:134:opt_pmux$523
+  Optimizing cells in module \uart_top.
+Performed a total of 2 changes.
+
+34. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+35. Executing OPT_DFF pass (perform DFF optimizations).
+
+36. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 0 unused cells and 73 unused wires.
+<suppressed ~1 debug messages>
+
+37. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+38. Rerunning OPT passes. (Maybe there is more to do…)
+
+39. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+40. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+Performed a total of 0 changes.
+
+41. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+42. Executing OPT_DFF pass (perform DFF optimizations).
+
+43. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+44. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+45. Executing FSM pass (extract and optimize FSM).
+
+45.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking uart_top.uart_rx_inst.state as FSM state register:
+    Circuit seems to be self-resetting.
+Not marking uart_top.uart_tx_inst.state as FSM state register:
+    Circuit seems to be self-resetting.
+
+45.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+45.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+45.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+45.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+45.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+45.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+45.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+46. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+47. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+48. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+49. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+Performed a total of 0 changes.
+
+50. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+51. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\uart_tx_inst.$procdff$420 ($adff) from module uart_top (D = \uart_tx_inst.next, Q = \uart_tx_inst.state).
+Adding EN signal on $flatten\uart_tx_inst.$procdff$415 ($adff) from module uart_top (D = $flatten\uart_tx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:58$34_Y [2:0], Q = \uart_tx_inst.data_cnt).
+Adding EN signal on $flatten\uart_tx_inst.$procdff$410 ($adff) from module uart_top (D = $flatten\uart_tx_inst.$0\stop_bit_flag[0:0], Q = \uart_tx_inst.stop_bit_flag).
+Adding EN signal on $flatten\uart_tx_inst.$procdff$405 ($adff) from module uart_top (D = $flatten\uart_tx_inst.$0\half_bit_tick[0:0], Q = \uart_tx_inst.half_bit_tick).
+Adding EN signal on $flatten\uart_rx_inst.$procdff$440 ($adff) from module uart_top (D = $flatten\uart_rx_inst.$0\tick_cnt[3:0], Q = \uart_rx_inst.tick_cnt).
+Adding EN signal on $flatten\uart_rx_inst.$procdff$435 ($adff) from module uart_top (D = { \rx \uart_rx_inst.data [7:1] }, Q = \uart_rx_inst.data).
+Adding EN signal on $flatten\uart_rx_inst.$procdff$430 ($adff) from module uart_top (D = $flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$15_Y [2:0], Q = \uart_rx_inst.data_cnt).
+Adding EN signal on $flatten\uart_rx_inst.$procdff$425 ($adff) from module uart_top (D = \uart_rx_inst.next, Q = \uart_rx_inst.state).
+Adding EN signal on $flatten\uart_baud_gen_inst.$procdff$400 ($adff) from module uart_top (D = $flatten\uart_baud_gen_inst.$procmux$79_Y, Q = \uart_baud_gen_inst.rx_baud).
+Adding EN signal on $flatten\uart_baud_gen_inst.$procdff$395 ($adff) from module uart_top (D = $flatten\uart_baud_gen_inst.$procmux$74_Y, Q = \uart_baud_gen_inst.tx_baud).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$515 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$procmux$375_Y, Q = \uart_axi_inst.S_AXI_RDATA).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$510 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\S_AXI_RVALID[0:0], Q = \uart_axi_inst.S_AXI_RVALID).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$505 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\S_AXI_ARREADY[0:0], Q = \uart_axi_inst.S_AXI_ARREADY).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$500 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\write_received[0:0], Q = \uart_axi_inst.write_received).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$495 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\address_received[0:0], Q = \uart_axi_inst.address_received).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$490 ($adff) from module uart_top (D = \S_AXI_WDATA, Q = \uart_axi_inst.wdata).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$485 ($adff) from module uart_top (D = \S_AXI_AWADDR, Q = \uart_axi_inst.awaddr).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$480 ($adff) from module uart_top (D = { \uart_axi_inst.wdata [31:3] \uart_axi_inst.wdata [0] }, Q = { \uart_axi_inst.UART_CFG [31:3] \uart_axi_inst.UART_CFG [0] }).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$480 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\UART_CFG[31:0] [1], Q = \uart_axi_inst.UART_CFG [1]).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$480 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\UART_CFG[31:0] [2], Q = \uart_axi_inst.UART_CFG [2]).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$475 ($adff) from module uart_top (D = \uart_axi_inst.wdata, Q = \uart_axi_inst.UART_TDR).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$470 ($adff) from module uart_top (D = \uart_rx_inst.data, Q = \uart_axi_inst.UART_RDR [7:0]).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$470 ($adff) from module uart_top (D = \uart_axi_inst.UART_RDR [31:8], Q = \uart_axi_inst.UART_RDR [31:8]).
+Handling D = Q on $auto$ff.cc:266:slice$606 ($adffe) from module uart_top (removing D path).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$465 ($adff) from module uart_top (D = \uart_axi_inst.wdata, Q = \uart_axi_inst.UART_STP).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$460 ($adff) from module uart_top (D = \uart_axi_inst.wdata, Q = \uart_axi_inst.UART_CPB).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$455 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\S_AXI_BVALID[0:0], Q = \uart_axi_inst.S_AXI_BVALID).
+Adding EN signal on $flatten\uart_axi_inst.$procdff$445 ($adff) from module uart_top (D = $flatten\uart_axi_inst.$0\S_AXI_AWREADY[0:0], Q = \uart_axi_inst.S_AXI_AWREADY).
+Setting constant 0-bit at position 0 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 1 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 2 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 3 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 4 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 5 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 6 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 7 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 8 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 9 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 10 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 11 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 12 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 13 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 14 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 15 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 16 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 17 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 18 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 19 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 20 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 21 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 22 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+Setting constant 0-bit at position 23 on $auto$ff.cc:266:slice$606 ($dlatch) from module uart_top.
+
+52. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 21 unused cells and 18 unused wires.
+<suppressed ~22 debug messages>
+
+53. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+<suppressed ~10 debug messages>
+
+54. Rerunning OPT passes. (Maybe there is more to do…)
+
+55. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~23 debug messages>
+
+56. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+Performed a total of 0 changes.
+
+57. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+58. Executing OPT_DFF pass (perform DFF optimizations).
+
+59. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+60. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+61. Rerunning OPT passes. (Maybe there is more to do…)
+
+62. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~23 debug messages>
+
+63. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+Performed a total of 0 changes.
+
+64. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+65. Executing OPT_DFF pass (perform DFF optimizations).
+
+66. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+67. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+68. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 5) from port B of cell uart_top.$flatten\uart_axi_inst.$procmux$379_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell uart_top.$flatten\uart_axi_inst.$procmux$378_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell uart_top.$flatten\uart_axi_inst.$procmux$377_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell uart_top.$flatten\uart_axi_inst.$procmux$357_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell uart_top.$flatten\uart_axi_inst.$procmux$351_CMP0 ($eq).
+Removed top 31 bits (of 32) from port B of cell uart_top.$flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:39$59 ($add).
+Removed top 31 bits (of 32) from port B of cell uart_top.$flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:30$56 ($add).
+Removed top 4 bits (of 32) from port A of cell uart_top.$flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:24$51 ($sub).
+Removed top 31 bits (of 32) from port B of cell uart_top.$flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:24$51 ($sub).
+Removed top 3 bits (of 32) from port Y of cell uart_top.$flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:24$51 ($sub).
+Removed top 1 bits (of 32) from port B of cell uart_top.$flatten\uart_baud_gen_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:22$47 ($eq).
+Removed top 31 bits (of 32) from port B of cell uart_top.$flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:21$44 ($sub).
+Removed top 3 bits (of 4) from port B of cell uart_top.$flatten\uart_tx_inst.$procmux$199_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell uart_top.$flatten\uart_tx_inst.$procmux$190_CMP0 ($eq).
+Removed top 2 bits (of 4) from mux cell uart_top.$flatten\uart_tx_inst.$procmux$138 ($mux).
+Removed top 1 bits (of 2) from port B of cell uart_top.$flatten\uart_tx_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:126$43 ($eq).
+Removed top 31 bits (of 32) from port B of cell uart_top.$flatten\uart_tx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:58$34 ($add).
+Removed top 29 bits (of 32) from port Y of cell uart_top.$flatten\uart_tx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:58$34 ($add).
+Removed top 1 bits (of 4) from port B of cell uart_top.$flatten\uart_tx_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:58$32 ($eq).
+Removed top 1 bits (of 4) from port B of cell uart_top.$flatten\uart_tx_inst.$ne$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:48$27 ($ne).
+Removed top 1 bits (of 2) from port B of cell uart_top.$auto$opt_dff.cc:195:make_patterns_logic$559 ($ne).
+Removed top 1 bits (of 2) from port B of cell uart_top.$auto$opt_dff.cc:195:make_patterns_logic$557 ($ne).
+Removed top 1 bits (of 2) from port B of cell uart_top.$auto$opt_dff.cc:195:make_patterns_logic$532 ($ne).
+Removed top 1 bits (of 2) from port B of cell uart_top.$auto$opt_dff.cc:195:make_patterns_logic$528 ($ne).
+Removed top 2 bits (of 4) from port B of cell uart_top.$flatten\uart_rx_inst.$procmux$267_CMP0 ($eq).
+Removed top 1 bits (of 4) from mux cell uart_top.$flatten\uart_rx_inst.$procmux$262 ($mux).
+Removed top 31 bits (of 32) from port B of cell uart_top.$flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$15 ($add).
+Removed top 29 bits (of 32) from port Y of cell uart_top.$flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$15 ($add).
+Removed top 1 bits (of 4) from port B of cell uart_top.$flatten\uart_rx_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$12 ($eq).
+Removed top 31 bits (of 32) from port B of cell uart_top.$flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:43$5 ($add).
+Removed top 28 bits (of 32) from port Y of cell uart_top.$flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:43$5 ($add).
+Removed top 3 bits (of 4) from port B of cell uart_top.$flatten\uart_rx_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:42$4 ($eq).
+Removed top 1 bits (of 4) from port B of cell uart_top.$flatten\uart_rx_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:37$1 ($eq).
+Removed top 29 bits (of 32) from wire uart_top.$flatten\uart_axi_inst.$0\UART_CFG[31:0].
+Removed top 1 bits (of 4) from wire uart_top.$flatten\uart_rx_inst.$4\next[3:0].
+Removed top 28 bits (of 32) from wire uart_top.$flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:43$5_Y.
+Removed top 29 bits (of 32) from wire uart_top.$flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$15_Y.
+Removed top 24 bits (of 32) from wire uart_top.UART_RDR.
+
+69. Executing PEEPOPT pass (run peephole optimizers).
+
+70. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+71. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module uart_top:
+  creating $macc model for $flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:30$56 ($add).
+  creating $macc model for $flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:39$59 ($add).
+  creating $macc model for $flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:21$44 ($sub).
+  creating $macc model for $flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:24$51 ($sub).
+  creating $macc model for $flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:43$5 ($add).
+  creating $macc model for $flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$15 ($add).
+  creating $macc model for $flatten\uart_tx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:58$34 ($add).
+  creating $alu model for $macc $flatten\uart_tx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:58$34.
+  creating $alu model for $macc $flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$15.
+  creating $alu model for $macc $flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:43$5.
+  creating $alu model for $macc $flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:24$51.
+  creating $alu model for $macc $flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:21$44.
+  creating $alu model for $macc $flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:39$59.
+  creating $alu model for $macc $flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:30$56.
+  creating $alu cell for $flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:30$56: $auto$alumacc.cc:485:replace_alu$626
+  creating $alu cell for $flatten\uart_baud_gen_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:39$59: $auto$alumacc.cc:485:replace_alu$629
+  creating $alu cell for $flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:21$44: $auto$alumacc.cc:485:replace_alu$632
+  creating $alu cell for $flatten\uart_baud_gen_inst.$sub$/home/kaansamet/RTLProjects/UART/src/uart_baud_gen.sv:24$51: $auto$alumacc.cc:485:replace_alu$635
+  creating $alu cell for $flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:43$5: $auto$alumacc.cc:485:replace_alu$638
+  creating $alu cell for $flatten\uart_rx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$15: $auto$alumacc.cc:485:replace_alu$641
+  creating $alu cell for $flatten\uart_tx_inst.$add$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:58$34: $auto$alumacc.cc:485:replace_alu$644
+  created 7 $alu and 0 $macc cells.
+
+72. Executing SHARE pass (SAT-based resource sharing).
+
+73. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+74. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+75. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~23 debug messages>
+
+76. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+Performed a total of 0 changes.
+
+77. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+78. Executing OPT_DFF pass (perform DFF optimizations).
+
+79. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+80. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+81. Executing MEMORY pass.
+
+81.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+81.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+81.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+81.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+81.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+81.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+81.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+81.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+81.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+81.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+82. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+83. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+<suppressed ~45 debug messages>
+
+84. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+85. Executing OPT_DFF pass (perform DFF optimizations).
+
+86. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 0 unused cells and 34 unused wires.
+<suppressed ~1 debug messages>
+
+87. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+88. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+<suppressed ~3 debug messages>
+
+89. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+90. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~8 debug messages>
+
+91. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+    Consolidated identical input bits for $mux cell $flatten\uart_rx_inst.$procmux$262:
+      Old ports: A=3'100, B=3'001, Y=$auto$wreduce.cc:461:run$622 [2:0]
+      New ports: A=2'10, B=2'01, Y={ $auto$wreduce.cc:461:run$622 [2] $auto$wreduce.cc:461:run$622 [0] }
+      New connections: $auto$wreduce.cc:461:run$622 [1] = 1'0
+    New ctrl vector for $pmux cell $flatten\uart_rx_inst.$procmux$286: { $flatten\uart_rx_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:42$4_Y $flatten\uart_rx_inst.$procmux$267_CMP $flatten\uart_rx_inst.$eq$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:57$12_Y }
+  Optimizing cells in module \uart_top.
+Performed a total of 2 changes.
+
+92. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+93. Executing OPT_SHARE pass.
+
+94. Executing OPT_DFF pass (perform DFF optimizations).
+
+95. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+96. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+97. Rerunning OPT passes. (Maybe there is more to do…)
+
+98. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~8 debug messages>
+
+99. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+Performed a total of 0 changes.
+
+100. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+101. Executing OPT_SHARE pass.
+
+102. Executing OPT_DFF pass (perform DFF optimizations).
+
+103. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+104. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+105. Executing TECHMAP pass (map to technology primitives).
+
+105.1. Executing Verilog-2005 frontend: /nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/9r0bh7sp051dpm8km8bqlb028anpd3v3-yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+105.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$b098bc6f249c0ac91c4d6e19d54b23c285914115\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$c04af8dbf0e5d1d69bbccb2c7bd8a93fc9ef54dc\_90_alu for cells of type $alu.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$54c4bd2cc03a4bfdf276706d1caa6fd6db51ab2d\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$constmap:ee5af906ae0d3d414c6a0471604c553ef70c8e09$paramod$92adee9538f2381d8e5006822c900eb986d754e8\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$20d3ee62d72123142eb855d7ddafd835e31ba009\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$c2e415ef15bc3ccd2723772353a6b450d3d76206\_90_pmux for cells of type $pmux.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1660 debug messages>
+
+106. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+<suppressed ~894 debug messages>
+
+107. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+<suppressed ~387 debug messages>
+Removed a total of 129 cells.
+
+108. Executing OPT_DFF pass (perform DFF optimizations).
+
+109. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 102 unused cells and 800 unused wires.
+<suppressed ~103 debug messages>
+
+110. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+111. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+112. Executing OPT_DFF pass (perform DFF optimizations).
+
+113. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+114. Executing ABC pass (technology mapping using ABC).
+
+114.1. Extracting gate netlist of module `\uart_top' to `<abc-temp-dir>/input.blif'..
+Extracted 1134 gates and 1381 wires to a netlist network with 245 inputs and 148 outputs.
+
+114.1.1. Executing ABC.
+Running ABC command: "/nix/store/6l3aj1gi4lja8z5s4lan2k2cfz9mqkrz-yosys-abc/bin/abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: Entered genlib library with 13 gates from file "<abc-temp-dir>/stdcells.genlib".
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+114.1.2. Re-integrating ABC results.
+ABC RESULTS:             ORNOT cells:       17
+ABC RESULTS:              XNOR cells:        8
+ABC RESULTS:               MUX cells:       44
+ABC RESULTS:              NAND cells:       46
+ABC RESULTS:               NOR cells:       31
+ABC RESULTS:               AND cells:       15
+ABC RESULTS:            ANDNOT cells:      328
+ABC RESULTS:               NOT cells:       91
+ABC RESULTS:                OR cells:      285
+ABC RESULTS:               XOR cells:      214
+ABC RESULTS:        internal signals:      988
+ABC RESULTS:           input signals:      245
+ABC RESULTS:          output signals:      148
+Removing temp directory.
+
+115. Executing OPT pass (performing simple optimizations).
+
+115.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+<suppressed ~2 debug messages>
+
+115.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+<suppressed ~42 debug messages>
+Removed a total of 14 cells.
+
+115.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+115.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 1 unused cells and 733 unused wires.
+<suppressed ~15 debug messages>
+
+115.5. Finished fast OPT passes.
+
+116. Executing HIERARCHY pass (managing design hierarchy).
+
+116.1. Analyzing design hierarchy..
+Top module:  \uart_top
+
+116.2. Analyzing design hierarchy..
+Top module:  \uart_top
+Removed 0 unused modules.
+
+117. Executing CHECK pass (checking for obvious problems).
+Checking module uart_top...
+Found and reported 0 problems.
+
+118. Printing statistics.
+
+=== uart_top ===
+
+   Number of wires:               1114
+   Number of wire bits:           1769
+   Number of public wires:          95
+   Number of public wire bits:     708
+   Number of ports:                 23
+   Number of port bits:            102
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1372
+     $_ANDNOT_                     327
+     $_AND_                         15
+     $_DFFE_PN0P_                  299
+     $_DFFE_PN1P_                    4
+     $_DFF_PN0_                      1
+     $_MUX_                         44
+     $_NAND_                        46
+     $_NOR_                         31
+     $_NOT_                         90
+     $_ORNOT_                       17
+     $_OR_                         272
+     $_XNOR_                         8
+     $_XOR_                        214
+     $scopeinfo                      4
+
+119. Generating Graphviz representation of design.
+Writing dot description to `/home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/06-yosys-synthesis/primitive_techmap.dot'.
+Dumping module uart_top to page 1.
+
+120. Executing OPT pass (performing simple optimizations).
+
+120.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+120.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+120.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \uart_top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+120.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \uart_top.
+Performed a total of 0 changes.
+
+120.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\uart_top'.
+Removed a total of 0 cells.
+
+120.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+120.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+
+120.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module uart_top.
+
+120.9. Finished OPT passes. (There is nothing left to do.)
+
+121. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 4 unused cells and 47 unused wires.
+<suppressed ~51 debug messages>
+{
+   "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/tmp/d894c0e4b99f4a9f8b8992a3eb84dab8.lib ",
+   "modules": {
+      "\\uart_top": {
+         "num_wires":         1067,
+         "num_wire_bits":     1442,
+         "num_pub_wires":     48,
+         "num_pub_wire_bits": 381,
+         "num_ports":         23,
+         "num_port_bits":     102,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1368,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 327,
+            "$_AND_": 15,
+            "$_DFFE_PN0P_": 299,
+            "$_DFFE_PN1P_": 4,
+            "$_DFF_PN0_": 1,
+            "$_MUX_": 44,
+            "$_NAND_": 46,
+            "$_NOR_": 31,
+            "$_NOT_": 90,
+            "$_ORNOT_": 17,
+            "$_OR_": 272,
+            "$_XNOR_": 8,
+            "$_XOR_": 214
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1067,
+         "num_wire_bits":     1442,
+         "num_pub_wires":     48,
+         "num_pub_wire_bits": 381,
+         "num_ports":         23,
+         "num_port_bits":     102,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1368,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 327,
+            "$_AND_": 15,
+            "$_DFFE_PN0P_": 299,
+            "$_DFFE_PN1P_": 4,
+            "$_DFF_PN0_": 1,
+            "$_MUX_": 44,
+            "$_NAND_": 46,
+            "$_NOR_": 31,
+            "$_NOT_": 90,
+            "$_ORNOT_": 17,
+            "$_OR_": 272,
+            "$_XNOR_": 8,
+            "$_XOR_": 214
+         }
+      }
+}
+
+122. Printing statistics.
+
+=== uart_top ===
+
+   Number of wires:               1067
+   Number of wire bits:           1442
+   Number of public wires:          48
+   Number of public wire bits:     381
+   Number of ports:                 23
+   Number of port bits:            102
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1368
+     $_ANDNOT_                     327
+     $_AND_                         15
+     $_DFFE_PN0P_                  299
+     $_DFFE_PN1P_                    4
+     $_DFF_PN0_                      1
+     $_MUX_                         44
+     $_NAND_                        46
+     $_NOR_                         31
+     $_NOT_                         90
+     $_ORNOT_                       17
+     $_OR_                         272
+     $_XNOR_                         8
+     $_XOR_                        214
+
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_DFF_PN0_ is unknown!
+   Area for cell type $_DFFE_PN0P_ is unknown!
+   Area for cell type $_DFFE_PN1P_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/home/kaansamet/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+123. Executing TECHMAP pass (map to technology primitives).
+
+123.1. Executing Verilog-2005 frontend: /home/kaansamet/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/home/kaansamet/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `\$_TBUF_'.
+Successfully finished Verilog frontend.
+
+123.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+124. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/home/kaansamet/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+125. Executing TECHMAP pass (map to technology primitives).
+
+125.1. Executing Verilog-2005 frontend: /home/kaansamet/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/home/kaansamet/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+Generating RTLIL representation for module `\$_DLATCH_P_'.
+Generating RTLIL representation for module `\$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+125.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+126. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+127. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+127.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\uart_top':
+  mapped 300 $_DFF_PN0_ cells to \sky130_fd_sc_hd__dfrtp_2 cells.
+  mapped 4 $_DFF_PN1_ cells to \sky130_fd_sc_hd__dfstp_2 cells.
+{
+   "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/tmp/d894c0e4b99f4a9f8b8992a3eb84dab8.lib ",
+   "modules": {
+      "\\uart_top": {
+         "num_wires":         1370,
+         "num_wire_bits":     1745,
+         "num_pub_wires":     48,
+         "num_pub_wire_bits": 381,
+         "num_ports":         23,
+         "num_port_bits":     102,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1671,
+         "area":              7987.660800,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 327,
+            "$_AND_": 15,
+            "$_MUX_": 347,
+            "$_NAND_": 46,
+            "$_NOR_": 31,
+            "$_NOT_": 90,
+            "$_ORNOT_": 17,
+            "$_OR_": 272,
+            "$_XNOR_": 8,
+            "$_XOR_": 214,
+            "sky130_fd_sc_hd__dfrtp_2": 300,
+            "sky130_fd_sc_hd__dfstp_2": 4
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1370,
+         "num_wire_bits":     1745,
+         "num_pub_wires":     48,
+         "num_pub_wire_bits": 381,
+         "num_ports":         23,
+         "num_port_bits":     102,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1671,
+         "area":              7987.660800,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 327,
+            "$_AND_": 15,
+            "$_MUX_": 347,
+            "$_NAND_": 46,
+            "$_NOR_": 31,
+            "$_NOT_": 90,
+            "$_ORNOT_": 17,
+            "$_OR_": 272,
+            "$_XNOR_": 8,
+            "$_XOR_": 214,
+            "sky130_fd_sc_hd__dfrtp_2": 300,
+            "sky130_fd_sc_hd__dfstp_2": 4
+         }
+      }
+}
+
+128. Printing statistics.
+
+=== uart_top ===
+
+   Number of wires:               1370
+   Number of wire bits:           1745
+   Number of public wires:          48
+   Number of public wire bits:     381
+   Number of ports:                 23
+   Number of port bits:            102
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1671
+     $_ANDNOT_                     327
+     $_AND_                         15
+     $_MUX_                        347
+     $_NAND_                        46
+     $_NOR_                         31
+     $_NOT_                         90
+     $_ORNOT_                       17
+     $_OR_                         272
+     $_XNOR_                         8
+     $_XOR_                        214
+     sky130_fd_sc_hd__dfrtp_2      300
+     sky130_fd_sc_hd__dfstp_2        4
+
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+
+   Chip area for module '\uart_top': 7987.660800
+     of which used for sequential elements: 7987.660800 (100.00%)
+
+[INFO] Using generated ABC script '/home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/06-yosys-synthesis/AREA_0.abc'…
+
+129. Executing ABC pass (technology mapping using ABC).
+
+129.1. Extracting gate netlist of module `\uart_top' to `/tmp/yosys-abc-8ikFqG/input.blif'..
+Extracted 1367 gates and 1719 wires to a netlist network with 352 inputs and 305 outputs.
+
+129.1.1. Executing ABC.
+Running ABC command: "/nix/store/6l3aj1gi4lja8z5s4lan2k2cfz9mqkrz-yosys-abc/bin/abc" -s -f /tmp/yosys-abc-8ikFqG/abc.script 2>&1
+ABC: ABC command line: "source /tmp/yosys-abc-8ikFqG/abc.script".
+ABC: 
+ABC: + read_blif /tmp/yosys-abc-8ikFqG/input.blif 
+ABC: + read_lib -w /home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/tmp/d894c0e4b99f4a9f8b8992a3eb84dab8.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/tmp/d894c0e4b99f4a9f8b8992a3eb84dab8.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use).  Time =     0.06 sec
+ABC: Memory =    9.54 MB. Time =     0.06 sec
+ABC: Warning: Detected 2 multi-output gates (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2/Y".
+ABC: Setting output load to be 33.442001.
+ABC: + source /home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: Cannot find the default PI driving cell (sky130_fd_sc_hd__inv_2/Y) in the library.
+ABC: WireLoad = "none"  Gates =    948 (  6.2 %)   Cap = 14.0 ff (  7.1 %)   Area =     9146.27 ( 69.2 %)   Delay =  5993.98 ps  (  3.7 %)               
+ABC: Path  0 --      25 : 0   12 pi                      A =   0.00  Df =   0.0   -0.0 ps  S =   0.0 ps  Cin =  0.0 ff  Cout =  36.6 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     728 : 4   14 sky130_fd_sc_hd__or4_2  A =   8.76  Df = 823.3 -589.0 ps  S = 229.4 ps  Cin =  1.5 ff  Cout =  45.1 ff  Cmax = 310.4 ff  G = 2855  
+ABC: Path  2 --     732 : 2   14 sky130_fd_sc_hd__or2_2  A =   6.26  Df =1296.5 -752.2 ps  S = 245.5 ps  Cin =  1.5 ff  Cout =  46.8 ff  Cmax = 299.4 ff  G = 3057  
+ABC: Path  3 --     748 : 4    6 sky130_fd_sc_hd__or4_2  A =   8.76  Df =2053.4-1276.7 ps  S = 158.5 ps  Cin =  1.5 ff  Cout =  20.0 ff  Cmax = 310.4 ff  G = 1271  
+ABC: Path  4 --     910 : 4    3 sky130_fd_sc_hd__or4_2  A =   8.76  Df =2691.6-1747.2 ps  S = 147.4 ps  Cin =  1.5 ff  Cout =  14.8 ff  Cmax = 310.4 ff  G =  949  
+ABC: Path  5 --    1202 : 3    1 sky130_fd_sc_hd__or3b_2 A =   8.76  Df =3150.0-2094.7 ps  S =  71.2 ps  Cin =  1.5 ff  Cout =   2.0 ff  Cmax = 269.2 ff  G =  124  
+ABC: Path  6 --    1205 : 3    2 sky130_fd_sc_hd__mux2_1 A =  11.26  Df =3444.3 -495.1 ps  S =  55.6 ps  Cin =  2.3 ff  Cout =   2.9 ff  Cmax = 173.0 ff  G =  121  
+ABC: Path  7 --    1216 : 4    2 sky130_fd_sc_hd__or4_2  A =   8.76  Df =4097.0-1043.5 ps  S =  98.5 ps  Cin =  1.5 ff  Cout =   3.0 ff  Cmax = 310.4 ff  G =  191  
+ABC: Path  8 --    1231 : 4    5 sky130_fd_sc_hd__or4b_2 A =  10.01  Df =4783.2-1533.7 ps  S = 144.4 ps  Cin =  1.5 ff  Cout =  14.8 ff  Cmax = 265.5 ff  G =  952  
+ABC: Path  9 --    1233 : 4    9 sky130_fd_sc_hd__or4_2  A =   8.76  Df =5487.5-2013.1 ps  S = 194.3 ps  Cin =  1.5 ff  Cout =  32.9 ff  Cmax = 310.4 ff  G = 2119  
+ABC: Path 10 --    1525 : 3    1 sky130_fd_sc_hd__mux2_1 A =  11.26  Df =5994.0-2084.8 ps  S = 300.2 ps  Cin =  2.3 ff  Cout =  33.4 ff  Cmax = 173.0 ff  G = 1465  
+ABC: Start-point = pi24 (\UART_CPB [4]).  End-point = po228 ($auto$rtlil.cc:2739:MuxGate$5734).
+ABC: netlist                       : i/o =  352/  305  lat =    0  nd =   948  edge =   2781  area =9147.14  delay =11.00  lev = 11
+ABC: + write_blif /tmp/yosys-abc-8ikFqG/output.blif 
+
+129.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o32a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o41a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31a_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2o_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a221o_2 cells:       30
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__or4bb_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand4_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a2111o_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:       24
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:       50
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o211a_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and4_2 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       56
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:       55
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       34
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       20
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__a32o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:       45
+ABC RESULTS:   sky130_fd_sc_hd__and4bb_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__nor4_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:      225
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:       59
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:       53
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:       23
+ABC RESULTS:        internal signals:     1062
+ABC RESULTS:           input signals:      352
+ABC RESULTS:          output signals:      305
+Removing temp directory.
+
+130. Executing SETUNDEF pass (replace undef values with defined constants).
+
+131. Executing HILOMAP pass (mapping to constant drivers).
+
+132. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+133. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \uart_top..
+Removed 0 unused cells and 1733 unused wires.
+<suppressed ~13 debug messages>
+
+134. Executing INSBUF pass (insert buffer cells for connected wires).
+
+135. Executing CHECK pass (checking for obvious problems).
+Checking module uart_top...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.46 (git sha1 e97731b9dda91fa5fa53ed87df7c34163ba59a41, clang++ 17.0.6 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/kaansamet/RTLProjects/UART/openlane/runs/RUN_2025-10-06_13-53-37/tmp/d894c0e4b99f4a9f8b8992a3eb84dab8.lib ",
+   "modules": {
+      "\\uart_top": {
+         "num_wires":         1237,
+         "num_wire_bits":     1316,
+         "num_pub_wires":     290,
+         "num_pub_wire_bits": 369,
+         "num_ports":         23,
+         "num_port_bits":     102,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1256,
+         "area":              17148.947200,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 8,
+            "sky130_fd_sc_hd__a211o_2": 18,
+            "sky130_fd_sc_hd__a211oi_2": 1,
+            "sky130_fd_sc_hd__a21bo_2": 7,
+            "sky130_fd_sc_hd__a21o_2": 8,
+            "sky130_fd_sc_hd__a21oi_2": 23,
+            "sky130_fd_sc_hd__a221o_2": 30,
+            "sky130_fd_sc_hd__a22o_2": 53,
+            "sky130_fd_sc_hd__a2bb2o_2": 4,
+            "sky130_fd_sc_hd__a31o_2": 6,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 2,
+            "sky130_fd_sc_hd__and2_2": 20,
+            "sky130_fd_sc_hd__and3_2": 56,
+            "sky130_fd_sc_hd__and3b_2": 7,
+            "sky130_fd_sc_hd__and4_2": 29,
+            "sky130_fd_sc_hd__and4bb_2": 3,
+            "sky130_fd_sc_hd__conb_1": 4,
+            "sky130_fd_sc_hd__dfrtp_2": 300,
+            "sky130_fd_sc_hd__dfstp_2": 4,
+            "sky130_fd_sc_hd__inv_2": 59,
+            "sky130_fd_sc_hd__mux2_1": 225,
+            "sky130_fd_sc_hd__mux4_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 45,
+            "sky130_fd_sc_hd__nand2b_2": 7,
+            "sky130_fd_sc_hd__nand3_2": 4,
+            "sky130_fd_sc_hd__nand4_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 55,
+            "sky130_fd_sc_hd__nor3_2": 3,
+            "sky130_fd_sc_hd__nor3b_2": 2,
+            "sky130_fd_sc_hd__nor4_2": 2,
+            "sky130_fd_sc_hd__nor4b_2": 7,
+            "sky130_fd_sc_hd__o2111ai_2": 1,
+            "sky130_fd_sc_hd__o211a_2": 12,
+            "sky130_fd_sc_hd__o211ai_2": 2,
+            "sky130_fd_sc_hd__o21a_2": 12,
+            "sky130_fd_sc_hd__o21ai_2": 33,
+            "sky130_fd_sc_hd__o21ba_2": 6,
+            "sky130_fd_sc_hd__o21bai_2": 3,
+            "sky130_fd_sc_hd__o221a_2": 1,
+            "sky130_fd_sc_hd__o22a_2": 5,
+            "sky130_fd_sc_hd__o22ai_2": 4,
+            "sky130_fd_sc_hd__o31a_2": 3,
+            "sky130_fd_sc_hd__o31ai_2": 3,
+            "sky130_fd_sc_hd__o32a_2": 1,
+            "sky130_fd_sc_hd__o41a_2": 1,
+            "sky130_fd_sc_hd__o41ai_2": 2,
+            "sky130_fd_sc_hd__or2_2": 34,
+            "sky130_fd_sc_hd__or3_2": 21,
+            "sky130_fd_sc_hd__or3b_2": 6,
+            "sky130_fd_sc_hd__or4_2": 24,
+            "sky130_fd_sc_hd__or4b_2": 14,
+            "sky130_fd_sc_hd__or4bb_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 50,
+            "sky130_fd_sc_hd__xor2_2": 22
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1237,
+         "num_wire_bits":     1316,
+         "num_pub_wires":     290,
+         "num_pub_wire_bits": 369,
+         "num_ports":         23,
+         "num_port_bits":     102,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1256,
+         "area":              17148.947200,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a2111o_2": 8,
+            "sky130_fd_sc_hd__a211o_2": 18,
+            "sky130_fd_sc_hd__a211oi_2": 1,
+            "sky130_fd_sc_hd__a21bo_2": 7,
+            "sky130_fd_sc_hd__a21o_2": 8,
+            "sky130_fd_sc_hd__a21oi_2": 23,
+            "sky130_fd_sc_hd__a221o_2": 30,
+            "sky130_fd_sc_hd__a22o_2": 53,
+            "sky130_fd_sc_hd__a2bb2o_2": 4,
+            "sky130_fd_sc_hd__a31o_2": 6,
+            "sky130_fd_sc_hd__a31oi_2": 1,
+            "sky130_fd_sc_hd__a32o_2": 2,
+            "sky130_fd_sc_hd__and2_2": 20,
+            "sky130_fd_sc_hd__and3_2": 56,
+            "sky130_fd_sc_hd__and3b_2": 7,
+            "sky130_fd_sc_hd__and4_2": 29,
+            "sky130_fd_sc_hd__and4bb_2": 3,
+            "sky130_fd_sc_hd__conb_1": 4,
+            "sky130_fd_sc_hd__dfrtp_2": 300,
+            "sky130_fd_sc_hd__dfstp_2": 4,
+            "sky130_fd_sc_hd__inv_2": 59,
+            "sky130_fd_sc_hd__mux2_1": 225,
+            "sky130_fd_sc_hd__mux4_2": 1,
+            "sky130_fd_sc_hd__nand2_2": 45,
+            "sky130_fd_sc_hd__nand2b_2": 7,
+            "sky130_fd_sc_hd__nand3_2": 4,
+            "sky130_fd_sc_hd__nand4_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 55,
+            "sky130_fd_sc_hd__nor3_2": 3,
+            "sky130_fd_sc_hd__nor3b_2": 2,
+            "sky130_fd_sc_hd__nor4_2": 2,
+            "sky130_fd_sc_hd__nor4b_2": 7,
+            "sky130_fd_sc_hd__o2111ai_2": 1,
+            "sky130_fd_sc_hd__o211a_2": 12,
+            "sky130_fd_sc_hd__o211ai_2": 2,
+            "sky130_fd_sc_hd__o21a_2": 12,
+            "sky130_fd_sc_hd__o21ai_2": 33,
+            "sky130_fd_sc_hd__o21ba_2": 6,
+            "sky130_fd_sc_hd__o21bai_2": 3,
+            "sky130_fd_sc_hd__o221a_2": 1,
+            "sky130_fd_sc_hd__o22a_2": 5,
+            "sky130_fd_sc_hd__o22ai_2": 4,
+            "sky130_fd_sc_hd__o31a_2": 3,
+            "sky130_fd_sc_hd__o31ai_2": 3,
+            "sky130_fd_sc_hd__o32a_2": 1,
+            "sky130_fd_sc_hd__o41a_2": 1,
+            "sky130_fd_sc_hd__o41ai_2": 2,
+            "sky130_fd_sc_hd__or2_2": 34,
+            "sky130_fd_sc_hd__or3_2": 21,
+            "sky130_fd_sc_hd__or3b_2": 6,
+            "sky130_fd_sc_hd__or4_2": 24,
+            "sky130_fd_sc_hd__or4b_2": 14,
+            "sky130_fd_sc_hd__or4bb_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 50,
+            "sky130_fd_sc_hd__xor2_2": 22
+         }
+      }
+}
+
+136. Printing statistics.
+
+=== uart_top ===
+
+   Number of wires:               1237
+   Number of wire bits:           1316
+   Number of public wires:         290
+   Number of public wire bits:     369
+   Number of ports:                 23
+   Number of port bits:            102
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1256
+     sky130_fd_sc_hd__a2111o_2       8
+     sky130_fd_sc_hd__a211o_2       18
+     sky130_fd_sc_hd__a211oi_2       1
+     sky130_fd_sc_hd__a21bo_2        7
+     sky130_fd_sc_hd__a21o_2         8
+     sky130_fd_sc_hd__a21oi_2       23
+     sky130_fd_sc_hd__a221o_2       30
+     sky130_fd_sc_hd__a22o_2        53
+     sky130_fd_sc_hd__a2bb2o_2       4
+     sky130_fd_sc_hd__a31o_2         6
+     sky130_fd_sc_hd__a31oi_2        1
+     sky130_fd_sc_hd__a32o_2         2
+     sky130_fd_sc_hd__and2_2        20
+     sky130_fd_sc_hd__and3_2        56
+     sky130_fd_sc_hd__and3b_2        7
+     sky130_fd_sc_hd__and4_2        29
+     sky130_fd_sc_hd__and4bb_2       3
+     sky130_fd_sc_hd__conb_1         4
+     sky130_fd_sc_hd__dfrtp_2      300
+     sky130_fd_sc_hd__dfstp_2        4
+     sky130_fd_sc_hd__inv_2         59
+     sky130_fd_sc_hd__mux2_1       225
+     sky130_fd_sc_hd__mux4_2         1
+     sky130_fd_sc_hd__nand2_2       45
+     sky130_fd_sc_hd__nand2b_2       7
+     sky130_fd_sc_hd__nand3_2        4
+     sky130_fd_sc_hd__nand4_2        1
+     sky130_fd_sc_hd__nor2_2        55
+     sky130_fd_sc_hd__nor3_2         3
+     sky130_fd_sc_hd__nor3b_2        2
+     sky130_fd_sc_hd__nor4_2         2
+     sky130_fd_sc_hd__nor4b_2        7
+     sky130_fd_sc_hd__o2111ai_2      1
+     sky130_fd_sc_hd__o211a_2       12
+     sky130_fd_sc_hd__o211ai_2       2
+     sky130_fd_sc_hd__o21a_2        12
+     sky130_fd_sc_hd__o21ai_2       33
+     sky130_fd_sc_hd__o21ba_2        6
+     sky130_fd_sc_hd__o21bai_2       3
+     sky130_fd_sc_hd__o221a_2        1
+     sky130_fd_sc_hd__o22a_2         5
+     sky130_fd_sc_hd__o22ai_2        4
+     sky130_fd_sc_hd__o31a_2         3
+     sky130_fd_sc_hd__o31ai_2        3
+     sky130_fd_sc_hd__o32a_2         1
+     sky130_fd_sc_hd__o41a_2         1
+     sky130_fd_sc_hd__o41ai_2        2
+     sky130_fd_sc_hd__or2_2         34
+     sky130_fd_sc_hd__or3_2         21
+     sky130_fd_sc_hd__or3b_2         6
+     sky130_fd_sc_hd__or4_2         24
+     sky130_fd_sc_hd__or4b_2        14
+     sky130_fd_sc_hd__or4bb_2        1
+     sky130_fd_sc_hd__xnor2_2       50
+     sky130_fd_sc_hd__xor2_2        22
+
+   Chip area for module '\uart_top': 17148.947200
+     of which used for sequential elements: 7987.660800 (46.58%)
+
+137. Executing Verilog backend.
+Dumping module `\uart_top'.
+
+138. Executing JSON backend.

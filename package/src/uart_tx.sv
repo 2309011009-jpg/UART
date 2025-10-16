@@ -1,4 +1,4 @@
-`include "/home/kaansamet/RTLProjects/UART/defines/uart_states.svh"
+`include "../defines/uart_states.svh"
 //! Packages the data with start and stop bits
 //! and sends it through the tx line when enabled.
 module uart_tx (

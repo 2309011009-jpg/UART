@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="uart_rx_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_uart_rx_sv_2743363308 " />
+            <top_module name="glbl" />
+            <top_module name="uart_rx_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="1,710.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="8,765.001 ns"></ZoomEndTime>
+      <Cursor1Time time="3,605.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="80"></NameColumnWidth>
+      <ValueColumnWidth column_width="66"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="15" />
+   <wvobject type="logic" fp_name="/uart_rx_tb/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_rx_tb/aresetn">
+      <obj_property name="ElementShortName">aresetn</obj_property>
+      <obj_property name="ObjectShortName">aresetn</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_rx_tb/en">
+      <obj_property name="ElementShortName">en</obj_property>
+      <obj_property name="ObjectShortName">en</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_rx_tb/uart_rx_inst/tick_cnt">
+      <obj_property name="ElementShortName">tick_cnt[3:0]</obj_property>
+      <obj_property name="ObjectShortName">tick_cnt[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_rx_tb/uart_rx_inst/data_cnt">
+      <obj_property name="ElementShortName">data_cnt[2:0]</obj_property>
+      <obj_property name="ObjectShortName">data_cnt[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_rx_tb/uart_rx_inst/state">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_rx_tb/tx">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_rx_tb/uart_tx_inst/state">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_rx_tb/uart_tx_inst/next">
+      <obj_property name="ElementShortName">next[3:0]</obj_property>
+      <obj_property name="ObjectShortName">next[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_rx_tb/rx_data">
+      <obj_property name="ElementShortName">rx_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_data[7:0]</obj_property>
+      <obj_property name="Radix">HEXRADIX</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_rx_tb/rx_tick">
+      <obj_property name="ElementShortName">rx_tick</obj_property>
+      <obj_property name="ObjectShortName">rx_tick</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_rx_tb/tx_tick">
+      <obj_property name="ElementShortName">tx_tick</obj_property>
+      <obj_property name="ObjectShortName">tx_tick</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_rx_tb/rx_done">
+      <obj_property name="ElementShortName">rx_done</obj_property>
+      <obj_property name="ObjectShortName">rx_done</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_rx_tb/tx_done">
+      <obj_property name="ElementShortName">tx_done</obj_property>
+      <obj_property name="ObjectShortName">tx_done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_rx_tb/cnt">
+      <obj_property name="ElementShortName">cnt[3:0]</obj_property>
+      <obj_property name="ObjectShortName">cnt[3:0]</obj_property>
+   </wvobject>
+</wave_config>

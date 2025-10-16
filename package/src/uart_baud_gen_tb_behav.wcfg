@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="uart_baud_gen_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_uart_baud_gen_sv_3028185104 " />
+            <top_module name="glbl" />
+            <top_module name="uart_baud_gen_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="216.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,069.001 ns"></ZoomEndTime>
+      <Cursor1Time time="415.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="68"></NameColumnWidth>
+      <ValueColumnWidth column_width="66"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="23" />
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_baud_gen_inst/aresetn">
+      <obj_property name="ElementShortName">aresetn</obj_property>
+      <obj_property name="ObjectShortName">aresetn</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_baud_gen_inst/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider38" type="divider">
+      <obj_property name="label">Baud</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_baud_gen_inst/tx_en">
+      <obj_property name="ElementShortName">tx_en</obj_property>
+      <obj_property name="ObjectShortName">tx_en</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_baud_gen_inst/rx_en">
+      <obj_property name="ElementShortName">rx_en</obj_property>
+      <obj_property name="ObjectShortName">rx_en</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_baud_gen_inst/tx_baud">
+      <obj_property name="ElementShortName">tx_baud[31:0]</obj_property>
+      <obj_property name="ObjectShortName">tx_baud[31:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_baud_gen_inst/rx_baud">
+      <obj_property name="ElementShortName">rx_baud[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rx_baud[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider39" type="divider">
+      <obj_property name="label">TX</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_tx_inst/en">
+      <obj_property name="ElementShortName">en</obj_property>
+      <obj_property name="ObjectShortName">en</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_tx_inst/tx">
+      <obj_property name="ElementShortName">tx</obj_property>
+      <obj_property name="ObjectShortName">tx</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_tx_inst/tick">
+      <obj_property name="ElementShortName">tick</obj_property>
+      <obj_property name="ObjectShortName">tick</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_tx_inst/tx_done">
+      <obj_property name="ElementShortName">tx_done</obj_property>
+      <obj_property name="ObjectShortName">tx_done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_tx_inst/state">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_tx_inst/next">
+      <obj_property name="ElementShortName">next[3:0]</obj_property>
+      <obj_property name="ObjectShortName">next[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_tx_inst/data_cnt">
+      <obj_property name="ElementShortName">data_cnt[2:0]</obj_property>
+      <obj_property name="ObjectShortName">data_cnt[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="divider40" type="divider">
+      <obj_property name="label">RX</obj_property>
+      <obj_property name="DisplayName">label</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_rx_inst/rx">
+      <obj_property name="ElementShortName">rx</obj_property>
+      <obj_property name="ObjectShortName">rx</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_rx_inst/tick">
+      <obj_property name="ElementShortName">tick</obj_property>
+      <obj_property name="ObjectShortName">tick</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/uart_baud_gen_tb/uart_rx_inst/rx_done">
+      <obj_property name="ElementShortName">rx_done</obj_property>
+      <obj_property name="ObjectShortName">rx_done</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_rx_inst/state">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_rx_inst/next">
+      <obj_property name="ElementShortName">next[3:0]</obj_property>
+      <obj_property name="ObjectShortName">next[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_rx_inst/data_cnt">
+      <obj_property name="ElementShortName">data_cnt[2:0]</obj_property>
+      <obj_property name="ObjectShortName">data_cnt[2:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/uart_baud_gen_tb/uart_rx_inst/data">
+      <obj_property name="ElementShortName">data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data[7:0]</obj_property>
+   </wvobject>
+</wave_config>

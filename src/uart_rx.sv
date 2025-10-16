@@ -1,4 +1,4 @@
-`include "/home/kaansamet/RTLProjects/UART/defines/uart_states.svh"
+`include "../defines/uart_states.svh"
 
 //! This module samples the data coming through the rx line according to
 //! the UART protocol and sends a rx_done signal.

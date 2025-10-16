@@ -1,0 +1,41 @@
+128. Printing statistics.
+
+=== uart_top ===
+
+   Number of wires:               1370
+   Number of wire bits:           1745
+   Number of public wires:          48
+   Number of public wire bits:     381
+   Number of ports:                 23
+   Number of port bits:            102
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1671
+     $_ANDNOT_                     327
+     $_AND_                         15
+     $_MUX_                        347
+     $_NAND_                        46
+     $_NOR_                         31
+     $_NOT_                         90
+     $_ORNOT_                       17
+     $_OR_                         272
+     $_XNOR_                         8
+     $_XOR_                        214
+     sky130_fd_sc_hd__dfrtp_2      300
+     sky130_fd_sc_hd__dfstp_2        4
+
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+
+   Chip area for module '\uart_top': 7987.660800
+     of which used for sequential elements: 7987.660800 (100.00%)
+

@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.1 (lin64) Build 6140274 Wed May 21 22:58:25 MDT 2025
-//Date        : Fri Oct  3 21:06:29 2025
+//Date        : Sat Oct 11 12:59:39 2025
 //Host        : LAPTOP-PALGQ262 running 64-bit Ubuntu 24.04.3 LTS
 //Command     : generate_target uart_integrated_wrapper.bd
 //Design      : uart_integrated_wrapper

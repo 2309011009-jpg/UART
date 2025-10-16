@@ -1,0 +1,36 @@
+%Warning-UNUSEDSIGNAL: /home/kaansamet/RTLProjects/UART/src/uart_top.v:8:23: Signal is not used: 'S_AXI_AWPROT'
+                                                                           : ... note: In instance 'uart_top'
+    8 |   input   wire [2:0]  S_AXI_AWPROT,
+      |                       ^~~~~~~~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.018
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: /home/kaansamet/RTLProjects/UART/src/uart_top.v:14:24: Signal is not used: 'S_AXI_WSTRB'
+                                                                            : ... note: In instance 'uart_top'
+   14 |   input   wire [3:0]   S_AXI_WSTRB,
+      |                        ^~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/kaansamet/RTLProjects/UART/src/uart_top.v:25:23: Signal is not used: 'S_AXI_ARPROT'
+                                                                            : ... note: In instance 'uart_top'
+   25 |   input   wire [2:0]  S_AXI_ARPROT,
+      |                       ^~~~~~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/kaansamet/RTLProjects/UART/src/uart_top.v:48:23: Bits of signal are not used: 'UART_STP'[31:2]
+                                                                            : ... note: In instance 'uart_top'
+   48 | wire [31:0] UART_CPB, UART_STP, UART_RDR, UART_TDR, UART_CFG;
+      |                       ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/kaansamet/RTLProjects/UART/src/uart_top.v:48:33: Signal is not used: 'UART_RDR'
+                                                                            : ... note: In instance 'uart_top'
+   48 | wire [31:0] UART_CPB, UART_STP, UART_RDR, UART_TDR, UART_CFG;
+      |                                 ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/kaansamet/RTLProjects/UART/src/uart_top.v:48:43: Bits of signal are not used: 'UART_TDR'[31:8]
+                                                                            : ... note: In instance 'uart_top'
+   48 | wire [31:0] UART_CPB, UART_STP, UART_RDR, UART_TDR, UART_CFG;
+      |                                           ^~~~~~~~
+%Warning-UNUSEDSIGNAL: /home/kaansamet/RTLProjects/UART/src/uart_top.v:48:53: Bits of signal are not used: 'UART_CFG'[31:1]
+                                                                            : ... note: In instance 'uart_top'
+   48 | wire [31:0] UART_CPB, UART_STP, UART_RDR, UART_TDR, UART_CFG;
+      |                                                     ^~~~~~~~
+%Warning-CASEINCOMPLETE: /home/kaansamet/RTLProjects/UART/src/uart_axi.sv:62:13: Case values incompletely covered (example pattern 0x1)
+   62 |             case(S_AXI_ARADDR)
+      |             ^~~~
+%Warning-CASEINCOMPLETE: /home/kaansamet/RTLProjects/UART/src/uart_axi.sv:120:13: Case values incompletely covered (example pattern 0x1)
+  120 |             case(awaddr)
+      |             ^~~~

@@ -1,0 +1,9 @@
+
+21. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\uart_tx.\tx' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_tx.\tx_done' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_tx.\baud_gen_en' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_tx.\next' from process `\uart_tx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_tx.sv:0$35'.
+No latch inferred for signal `\uart_rx.\baud_gen_en' from process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+No latch inferred for signal `\uart_rx.\rx_done' from process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.
+No latch inferred for signal `\uart_rx.\next' from process `\uart_rx.$proc$/home/kaansamet/RTLProjects/UART/src/uart_rx.sv:0$18'.

@@ -1,0 +1,16 @@
+{
+    "DESIGN_NAME": "uart_top",
+    "FP_PDN_MULTILAYER": false,
+    "CLOCK_PORT": "S_AXI_ACLK",
+    "CLOCK_PERIOD": 20,
+    "VERILOG_FILES": [
+        "dir::../src/uart_axi.sv",
+        "dir::../src/uart_baud_gen.sv",
+        "dir::../src/uart_rx.sv",
+        "dir::../src/uart_tx.sv",
+        "dir::../src/uart_top.v",
+        "dir::../defines/uart_states.svh",
+        "dir::../defines/uart_addresses.svh"
+    ],
+    "FP_CORE_UTIL": 40
+}

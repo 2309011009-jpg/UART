@@ -1,0 +1,96 @@
+┏━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Macro/Instance ┃ Power Pins ┃ Disconnected ┃ Signal Pins     ┃ Disconnected    ┃
+┡━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ uart_top       │ VPWR       │              │ S_AXI_ACLK      │ S_AXI_ARPROT[0] │
+│                │ VGND       │              │ S_AXI_ARADDR[0] │ S_AXI_ARPROT[1] │
+│                │            │              │ S_AXI_ARADDR[1] │ S_AXI_ARPROT[2] │
+│                │            │              │ S_AXI_ARADDR[2] │ S_AXI_AWPROT[0] │
+│                │            │              │ S_AXI_ARADDR[3] │ S_AXI_AWPROT[1] │
+│                │            │              │ S_AXI_ARADDR[4] │ S_AXI_AWPROT[2] │
+│                │            │              │ S_AXI_ARESETN   │ S_AXI_WSTRB[0]  │
+│                │            │              │ S_AXI_ARREADY   │ S_AXI_WSTRB[1]  │
+│                │            │              │ S_AXI_ARVALID   │ S_AXI_WSTRB[2]  │
+│                │            │              │ S_AXI_AWADDR[0] │ S_AXI_WSTRB[3]  │
+│                │            │              │ S_AXI_AWADDR[1] │                 │
+│                │            │              │ S_AXI_AWADDR[2] │                 │
+│                │            │              │ S_AXI_AWADDR[3] │                 │
+│                │            │              │ S_AXI_AWADDR[4] │                 │
+│                │            │              │ S_AXI_AWREADY   │                 │
+│                │            │              │ S_AXI_AWVALID   │                 │
+│                │            │              │ S_AXI_BREADY    │                 │
+│                │            │              │ S_AXI_BRESP[0]  │                 │
+│                │            │              │ S_AXI_BRESP[1]  │                 │
+│                │            │              │ S_AXI_BVALID    │                 │
+│                │            │              │ S_AXI_RDATA[0]  │                 │
+│                │            │              │ S_AXI_RDATA[10] │                 │
+│                │            │              │ S_AXI_RDATA[11] │                 │
+│                │            │              │ S_AXI_RDATA[12] │                 │
+│                │            │              │ S_AXI_RDATA[13] │                 │
+│                │            │              │ S_AXI_RDATA[14] │                 │
+│                │            │              │ S_AXI_RDATA[15] │                 │
+│                │            │              │ S_AXI_RDATA[16] │                 │
+│                │            │              │ S_AXI_RDATA[17] │                 │
+│                │            │              │ S_AXI_RDATA[18] │                 │
+│                │            │              │ S_AXI_RDATA[19] │                 │
+│                │            │              │ S_AXI_RDATA[1]  │                 │
+│                │            │              │ S_AXI_RDATA[20] │                 │
+│                │            │              │ S_AXI_RDATA[21] │                 │
+│                │            │              │ S_AXI_RDATA[22] │                 │
+│                │            │              │ S_AXI_RDATA[23] │                 │
+│                │            │              │ S_AXI_RDATA[24] │                 │
+│                │            │              │ S_AXI_RDATA[25] │                 │
+│                │            │              │ S_AXI_RDATA[26] │                 │
+│                │            │              │ S_AXI_RDATA[27] │                 │
+│                │            │              │ S_AXI_RDATA[28] │                 │
+│                │            │              │ S_AXI_RDATA[29] │                 │
+│                │            │              │ S_AXI_RDATA[2]  │                 │
+│                │            │              │ S_AXI_RDATA[30] │                 │
+│                │            │              │ S_AXI_RDATA[31] │                 │
+│                │            │              │ S_AXI_RDATA[3]  │                 │
+│                │            │              │ S_AXI_RDATA[4]  │                 │
+│                │            │              │ S_AXI_RDATA[5]  │                 │
+│                │            │              │ S_AXI_RDATA[6]  │                 │
+│                │            │              │ S_AXI_RDATA[7]  │                 │
+│                │            │              │ S_AXI_RDATA[8]  │                 │
+│                │            │              │ S_AXI_RDATA[9]  │                 │
+│                │            │              │ S_AXI_RREADY    │                 │
+│                │            │              │ S_AXI_RRESP[0]  │                 │
+│                │            │              │ S_AXI_RRESP[1]  │                 │
+│                │            │              │ S_AXI_RVALID    │                 │
+│                │            │              │ S_AXI_WDATA[0]  │                 │
+│                │            │              │ S_AXI_WDATA[10] │                 │
+│                │            │              │ S_AXI_WDATA[11] │                 │
+│                │            │              │ S_AXI_WDATA[12] │                 │
+│                │            │              │ S_AXI_WDATA[13] │                 │
+│                │            │              │ S_AXI_WDATA[14] │                 │
+│                │            │              │ S_AXI_WDATA[15] │                 │
+│                │            │              │ S_AXI_WDATA[16] │                 │
+│                │            │              │ S_AXI_WDATA[17] │                 │
+│                │            │              │ S_AXI_WDATA[18] │                 │
+│                │            │              │ S_AXI_WDATA[19] │                 │
+│                │            │              │ S_AXI_WDATA[1]  │                 │
+│                │            │              │ S_AXI_WDATA[20] │                 │
+│                │            │              │ S_AXI_WDATA[21] │                 │
+│                │            │              │ S_AXI_WDATA[22] │                 │
+│                │            │              │ S_AXI_WDATA[23] │                 │
+│                │            │              │ S_AXI_WDATA[24] │                 │
+│                │            │              │ S_AXI_WDATA[25] │                 │
+│                │            │              │ S_AXI_WDATA[26] │                 │
+│                │            │              │ S_AXI_WDATA[27] │                 │
+│                │            │              │ S_AXI_WDATA[28] │                 │
+│                │            │              │ S_AXI_WDATA[29] │                 │
+│                │            │              │ S_AXI_WDATA[2]  │                 │
+│                │            │              │ S_AXI_WDATA[30] │                 │
+│                │            │              │ S_AXI_WDATA[31] │                 │
+│                │            │              │ S_AXI_WDATA[3]  │                 │
+│                │            │              │ S_AXI_WDATA[4]  │                 │
+│                │            │              │ S_AXI_WDATA[5]  │                 │
+│                │            │              │ S_AXI_WDATA[6]  │                 │
+│                │            │              │ S_AXI_WDATA[7]  │                 │
+│                │            │              │ S_AXI_WDATA[8]  │                 │
+│                │            │              │ S_AXI_WDATA[9]  │                 │
+│                │            │              │ S_AXI_WREADY    │                 │
+│                │            │              │ S_AXI_WVALID    │                 │
+│                │            │              │ rx              │                 │
+│                │            │              │ tx              │                 │
+└────────────────┴────────────┴──────────────┴─────────────────┴─────────────────┘

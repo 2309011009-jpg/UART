@@ -1,0 +1,19 @@
+{
+	"design__io": 104,
+	"design__die__area": 49903.4,
+	"design__core__area": 42791,
+	"design__instance__count": 2281,
+	"design__instance__area": 19966.6,
+	"design__instance__count__stdcell": 2281,
+	"design__instance__area__stdcell": 19966.6,
+	"design__instance__count__macros": 0,
+	"design__instance__area__macros": 0,
+	"design__instance__utilization": 0.466608,
+	"design__instance__utilization__stdcell": 0.466608,
+	"design__instance__count__class:fill_cell": 2868,
+	"design__instance__count__class:tap_cell": 585,
+	"design__instance__count__class:antenna_cell": 4,
+	"design__instance__count__class:standard_cell": 1692,
+	"flow__warnings__count": 2,
+	"flow__errors__count": 0
+}

@@ -75,7 +75,7 @@
     "components": {
       "uart_top_0": {
         "vlnv": "localdomain:user:uart_top:1.0",
-        "ip_revision": "3",
+        "ip_revision": "4",
         "xci_name": "uart_integrated_uart_top_0_0",
         "xci_path": "ip/uart_integrated_uart_top_0_0/uart_integrated_uart_top_0_0.xci",
         "inst_hier_path": "uart_top_0",

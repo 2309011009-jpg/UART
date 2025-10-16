@@ -1,4 +1,4 @@
-`include "/home/kaansamet/RTLProjects/UART/defines/uart_addresses.svh"
+`include "../defines/uart_addresses.svh"
 
 module uart_axi (
 
@@ -74,7 +74,7 @@ always_ff @(posedge S_AXI_ACLK or negedge S_AXI_ARESETN)
     end
 
 // Write Operasyonu
-logic   [31:0]  awaddr;
+logic   [4:0]  awaddr;
 logic   [31:0]  wdata;
 
 logic address_received;
